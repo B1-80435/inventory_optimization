@@ -1,0 +1,201 @@
+property_id,item_id,item_name,category,total_wastage_units,total_wastage_cost,avg_monthly_wastage_units,rank
+P001,I007,Mutton,meat,3540,1345200,147.5,1
+P003,I007,Mutton,meat,3380,1284400,140.8,2
+P002,I007,Mutton,meat,3310,1257800,137.9,3
+P001,I006,Chicken Breast,meat,5696,1253120,237.3,4
+P001,I008,Fish Fillet,seafood,4321,1253090,180.0,5
+P003,I008,Fish Fillet,seafood,3995,1158550,166.5,6
+P003,I006,Chicken Breast,meat,5149,1132780,214.5,7
+P002,I006,Chicken Breast,meat,5070,1115400,211.2,8
+P002,I008,Fish Fillet,seafood,3770,1093300,157.1,9
+P004,I007,Mutton,meat,2855,1084900,119.0,10
+P004,I008,Fish Fillet,seafood,3699,1072710,154.1,11
+P005,I007,Mutton,meat,2742,1041960,114.2,12
+P004,I006,Chicken Breast,meat,4525,995500,188.5,13
+P005,I008,Fish Fillet,seafood,3431,994990,143.0,14
+P001,I009,Prawns,seafood,2924,994160,121.8,15
+P005,I006,Chicken Breast,meat,4309,947980,179.5,16
+P003,I009,Prawns,seafood,2691,914940,112.1,17
+P002,I009,Prawns,seafood,2627,893180,109.5,18
+P004,I009,Prawns,seafood,2455,834700,102.3,19
+P005,I009,Prawns,seafood,2270,771800,94.6,20
+P001,I002,Paneer,dairy,8534,768060,355.6,21
+P001,I038,Fresh Juice Mix,beverage,6234,748080,259.8,22
+P003,I002,Paneer,dairy,8208,738720,342.0,23
+P002,I002,Paneer,dairy,7948,715320,331.2,24
+P002,I038,Fresh Juice Mix,beverage,5725,687000,238.5,25
+P003,I038,Fresh Juice Mix,beverage,5722,686640,238.4,26
+P004,I002,Paneer,dairy,7080,637200,295.0,27
+P005,I002,Paneer,dairy,6684,601560,278.5,28
+P004,I038,Fresh Juice Mix,beverage,4948,593760,206.2,29
+P001,I001,Fresh Milk,dairy,12833,577485,534.7,30
+P005,I038,Fresh Juice Mix,beverage,4682,561840,195.1,31
+P002,I001,Fresh Milk,dairy,12180,548100,507.5,32
+P003,I001,Fresh Milk,dairy,11962,538290,498.4,33
+P004,I001,Fresh Milk,dairy,10543,474435,439.3,34
+P005,I001,Fresh Milk,dairy,10217,459765,425.7,35
+P001,I016,Mushrooms,vegetable,3494,314460,145.6,36
+P001,I005,Cream,dairy,3927,314160,163.6,37
+P003,I005,Cream,dairy,3807,304560,158.6,38
+P003,I016,Mushrooms,vegetable,3336,300240,139.0,39
+P002,I016,Mushrooms,vegetable,3307,297630,137.8,40
+P002,I005,Cream,dairy,3662,292960,152.6,41
+P004,I005,Cream,dairy,3315,265200,138.1,42
+P005,I005,Cream,dairy,3264,261120,136.0,43
+P004,I016,Mushrooms,vegetable,2894,260460,120.6,44
+P005,I016,Mushrooms,vegetable,2728,245520,113.7,45
+P001,I004,Curd / Yogurt,dairy,7959,238770,331.6,46
+P001,I024,Strawberries,fruit,2869,229520,119.5,47
+P003,I004,Curd / Yogurt,dairy,7606,228180,316.9,48
+P002,I004,Curd / Yogurt,dairy,7277,218310,303.2,49
+P003,I024,Strawberries,fruit,2728,218240,113.7,50
+P002,I024,Strawberries,fruit,2583,206640,107.6,51
+P001,I027,Croissant,bakery,7984,199600,332.7,52
+P004,I004,Curd / Yogurt,dairy,6579,197370,274.1,53
+P003,I027,Croissant,bakery,7667,191675,319.5,54
+P004,I024,Strawberries,fruit,2359,188720,98.3,55
+P005,I004,Curd / Yogurt,dairy,6229,186870,259.5,56
+P001,I023,Mangoes,fruit,4582,183280,190.9,57
+P002,I027,Croissant,bakery,7206,180150,300.2,58
+P005,I024,Strawberries,fruit,2241,179280,93.4,59
+P001,I017,Lettuce,vegetable,4309,172360,179.5,60
+P004,I027,Croissant,bakery,6545,163625,272.7,61
+P005,I027,Croissant,bakery,6529,163225,272.0,62
+P002,I023,Mangoes,fruit,4014,160560,167.2,63
+P003,I023,Mangoes,fruit,4003,160120,166.8,64
+P003,I017,Lettuce,vegetable,3844,153760,160.2,65
+P002,I017,Lettuce,vegetable,3671,146840,153.0,66
+P003,I011,Tomatoes,vegetable,7310,146200,304.6,67
+P004,I023,Mangoes,fruit,3630,145200,151.2,68
+P001,I011,Tomatoes,vegetable,7193,143860,299.7,69
+P005,I023,Mangoes,fruit,3586,143440,149.4,70
+P001,I025,Bread Loaf,bakery,3537,141480,147.4,71
+P005,I017,Lettuce,vegetable,3397,135880,141.5,72
+P004,I017,Lettuce,vegetable,3375,135000,140.6,73
+P003,I025,Bread Loaf,bakery,3280,131200,136.7,74
+P002,I025,Bread Loaf,bakery,3278,131120,136.6,75
+P004,I011,Tomatoes,vegetable,6443,128860,268.5,76
+P002,I011,Tomatoes,vegetable,6423,128460,267.6,77
+P005,I011,Tomatoes,vegetable,6184,123680,257.7,78
+P001,I015,Spinach,vegetable,4625,115625,192.7,79
+P004,I025,Bread Loaf,bakery,2882,115280,120.1,80
+P005,I025,Bread Loaf,bakery,2782,111280,115.9,81
+P003,I015,Spinach,vegetable,4270,106750,177.9,82
+P002,I015,Spinach,vegetable,4105,102625,171.0,83
+P001,I026,Burger Buns,bakery,12724,101792,530.2,84
+P004,I015,Spinach,vegetable,3871,96775,161.3,85
+P002,I026,Burger Buns,bakery,11707,93656,487.8,86
+P003,I026,Burger Buns,bakery,11582,92656,482.6,87
+P005,I015,Spinach,vegetable,3598,89950,149.9,88
+P001,I018,Cucumber,vegetable,4450,89000,185.4,89
+P004,I026,Burger Buns,bakery,10311,82488,429.6,90
+P003,I018,Cucumber,vegetable,4037,80740,168.2,91
+P002,I018,Cucumber,vegetable,4028,80560,167.8,92
+P005,I026,Burger Buns,bakery,10035,80280,418.1,93
+P004,I018,Cucumber,vegetable,3607,72140,150.3,94
+P003,I014,Capsicum,vegetable,2058,72030,85.8,95
+P001,I014,Capsicum,vegetable,2037,71295,84.9,96
+P002,I014,Capsicum,vegetable,2028,70980,84.5,97
+P005,I018,Cucumber,vegetable,3547,70940,147.8,98
+P004,I014,Capsicum,vegetable,1901,66535,79.2,99
+P005,I014,Capsicum,vegetable,1744,61040,72.7,100
+P001,I022,Lemons,fruit,5786,28930,241.1,101
+P003,I022,Lemons,fruit,5572,27860,232.2,102
+P002,I022,Lemons,fruit,5285,26425,220.2,103
+P004,I022,Lemons,fruit,4973,24865,207.2,104
+P005,I022,Lemons,fruit,4769,23845,198.7,105
+P002,I032,Soy Sauce (500ml),condiment,0,0,0.0,106
+P002,I030,All Purpose Flour,dry_goods,0,0,0.0,107
+P002,I031,Olive Oil (1L),condiment,0,0,0.0,108
+P002,I028,Pasta (dry),dry_goods,0,0,0.0,109
+P002,I019,Carrots,vegetable,0,0,0.0,110
+P002,I020,Garlic,spice,0,0,0.0,111
+P002,I029,Rice (basmati),dry_goods,0,0,0.0,112
+P002,I003,Butter,dairy,0,0,0.0,113
+P002,I010,Eggs,protein,0,0,0.0,114
+P002,I012,Onions,vegetable,0,0,0.0,115
+P002,I013,Potatoes,vegetable,0,0,0.0,116
+P001,I036,Wine (bottle),beverage,0,0,0.0,117
+P001,I037,Soft Drinks (case),beverage,0,0,0.0,118
+P001,I010,Eggs,protein,0,0,0.0,119
+P002,I021,Ginger,spice,0,0,0.0,120
+P001,I021,Ginger,spice,0,0,0.0,121
+P001,I020,Garlic,spice,0,0,0.0,122
+P001,I019,Carrots,vegetable,0,0,0.0,123
+P001,I013,Potatoes,vegetable,0,0,0.0,124
+P001,I029,Rice (basmati),dry_goods,0,0,0.0,125
+P001,I030,All Purpose Flour,dry_goods,0,0,0.0,126
+P001,I031,Olive Oil (1L),condiment,0,0,0.0,127
+P001,I028,Pasta (dry),dry_goods,0,0,0.0,128
+P001,I032,Soy Sauce (500ml),condiment,0,0,0.0,129
+P001,I033,Tomato Puree,canned,0,0,0.0,130
+P001,I035,Beer (case 24),beverage,0,0,0.0,131
+P001,I034,Coconut Milk (can),canned,0,0,0.0,132
+P001,I039,Coffee Beans (kg),beverage,0,0,0.0,133
+P001,I040,Tea Bags (box),beverage,0,0,0.0,134
+P001,I003,Butter,dairy,0,0,0.0,135
+P001,I012,Onions,vegetable,0,0,0.0,136
+P004,I013,Potatoes,vegetable,0,0,0.0,137
+P004,I012,Onions,vegetable,0,0,0.0,138
+P004,I010,Eggs,protein,0,0,0.0,139
+P004,I003,Butter,dairy,0,0,0.0,140
+P003,I029,Rice (basmati),dry_goods,0,0,0.0,141
+P003,I030,All Purpose Flour,dry_goods,0,0,0.0,142
+P003,I031,Olive Oil (1L),condiment,0,0,0.0,143
+P003,I028,Pasta (dry),dry_goods,0,0,0.0,144
+P003,I032,Soy Sauce (500ml),condiment,0,0,0.0,145
+P003,I033,Tomato Puree,canned,0,0,0.0,146
+P003,I035,Beer (case 24),beverage,0,0,0.0,147
+P003,I034,Coconut Milk (can),canned,0,0,0.0,148
+P003,I036,Wine (bottle),beverage,0,0,0.0,149
+P003,I037,Soft Drinks (case),beverage,0,0,0.0,150
+P003,I039,Coffee Beans (kg),beverage,0,0,0.0,151
+P003,I040,Tea Bags (box),beverage,0,0,0.0,152
+P003,I003,Butter,dairy,0,0,0.0,153
+P002,I033,Tomato Puree,canned,0,0,0.0,154
+P002,I035,Beer (case 24),beverage,0,0,0.0,155
+P002,I034,Coconut Milk (can),canned,0,0,0.0,156
+P002,I036,Wine (bottle),beverage,0,0,0.0,157
+P002,I037,Soft Drinks (case),beverage,0,0,0.0,158
+P002,I039,Coffee Beans (kg),beverage,0,0,0.0,159
+P002,I040,Tea Bags (box),beverage,0,0,0.0,160
+P003,I013,Potatoes,vegetable,0,0,0.0,161
+P003,I019,Carrots,vegetable,0,0,0.0,162
+P003,I010,Eggs,protein,0,0,0.0,163
+P003,I012,Onions,vegetable,0,0,0.0,164
+P003,I020,Garlic,spice,0,0,0.0,165
+P003,I021,Ginger,spice,0,0,0.0,166
+P004,I032,Soy Sauce (500ml),condiment,0,0,0.0,167
+P004,I031,Olive Oil (1L),condiment,0,0,0.0,168
+P005,I003,Butter,dairy,0,0,0.0,169
+P004,I033,Tomato Puree,canned,0,0,0.0,170
+P004,I035,Beer (case 24),beverage,0,0,0.0,171
+P004,I034,Coconut Milk (can),canned,0,0,0.0,172
+P004,I036,Wine (bottle),beverage,0,0,0.0,173
+P004,I037,Soft Drinks (case),beverage,0,0,0.0,174
+P004,I039,Coffee Beans (kg),beverage,0,0,0.0,175
+P004,I040,Tea Bags (box),beverage,0,0,0.0,176
+P004,I021,Ginger,spice,0,0,0.0,177
+P004,I020,Garlic,spice,0,0,0.0,178
+P004,I019,Carrots,vegetable,0,0,0.0,179
+P004,I028,Pasta (dry),dry_goods,0,0,0.0,180
+P004,I029,Rice (basmati),dry_goods,0,0,0.0,181
+P004,I030,All Purpose Flour,dry_goods,0,0,0.0,182
+P005,I010,Eggs,protein,0,0,0.0,183
+P005,I012,Onions,vegetable,0,0,0.0,184
+P005,I021,Ginger,spice,0,0,0.0,185
+P005,I020,Garlic,spice,0,0,0.0,186
+P005,I019,Carrots,vegetable,0,0,0.0,187
+P005,I013,Potatoes,vegetable,0,0,0.0,188
+P005,I029,Rice (basmati),dry_goods,0,0,0.0,189
+P005,I030,All Purpose Flour,dry_goods,0,0,0.0,190
+P005,I031,Olive Oil (1L),condiment,0,0,0.0,191
+P005,I028,Pasta (dry),dry_goods,0,0,0.0,192
+P005,I032,Soy Sauce (500ml),condiment,0,0,0.0,193
+P005,I033,Tomato Puree,canned,0,0,0.0,194
+P005,I035,Beer (case 24),beverage,0,0,0.0,195
+P005,I034,Coconut Milk (can),canned,0,0,0.0,196
+P005,I036,Wine (bottle),beverage,0,0,0.0,197
+P005,I037,Soft Drinks (case),beverage,0,0,0.0,198
+P005,I039,Coffee Beans (kg),beverage,0,0,0.0,199
+P005,I040,Tea Bags (box),beverage,0,0,0.0,200

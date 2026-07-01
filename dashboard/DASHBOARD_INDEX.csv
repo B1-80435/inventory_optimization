@@ -1,0 +1,17 @@
+view,file,description
+executive,exec_wastage_trend.csv,Monthly wastage baseline vs optimized trend
+executive,exec_procurement_trend.csv,Monthly procurement cost and food cost %
+executive,exec_stockout_trend.csv,Monthly stockout days and revenue protected
+executive,exec_monthly_savings.csv,Combined monthly savings (wastage + stockout)
+executive,exec_kpi_scorecard.csv,Headline KPIs: baseline vs optimized
+executive,exec_annual_projections.csv,Annualized benefit projections
+executive,exec_kpi_by_property.csv,KPI breakdown per resort property
+operations,ops_forecast_vs_actual.csv,Forecast vs actual sales per item (last 30d + 14d ahead)
+operations,ops_order_recommendations.csv,Full procurement recommendation table
+operations,ops_low_stock_alerts.csv,Urgent low-stock alert panel
+operations,ops_wastage_heatmap.csv,Wastage heatmap by item × property × month
+operations,ops_model_evaluation.csv,Forecast model MAE / MAPE / Bias
+inventory_health,inv_turnover_ratio.csv,Inventory turnover ratio (daily + 30d avg)
+inventory_health,inv_days_stock_remaining.csv,Days of stock remaining with status label
+inventory_health,inv_top_wastage_items.csv,Top wastage items ranked by cost
+inventory_health,inv_health_snapshot.csv,Combined inventory health snapshot

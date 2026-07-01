@@ -1,0 +1,41 @@
+item_id,item_name,category,shelf_life_days,unit_cost,supplier_lead_time_days
+I001,Fresh Milk,dairy,2,45,1
+I002,Paneer,dairy,4,90,2
+I003,Butter,dairy,14,55,2
+I004,Curd / Yogurt,dairy,3,30,1
+I005,Cream,dairy,5,80,2
+I006,Chicken Breast,meat,2,220,1
+I007,Mutton,meat,2,380,1
+I008,Fish Fillet,seafood,1,290,1
+I009,Prawns,seafood,1,340,1
+I010,Eggs,protein,21,8,2
+I011,Tomatoes,vegetable,5,20,1
+I012,Onions,vegetable,30,15,2
+I013,Potatoes,vegetable,21,18,2
+I014,Capsicum,vegetable,7,35,1
+I015,Spinach,vegetable,2,25,1
+I016,Mushrooms,vegetable,3,90,1
+I017,Lettuce,vegetable,3,40,1
+I018,Cucumber,vegetable,5,20,1
+I019,Carrots,vegetable,10,22,1
+I020,Garlic,spice,30,60,3
+I021,Ginger,spice,14,50,2
+I022,Lemons,fruit,7,5,2
+I023,Mangoes,fruit,4,40,1
+I024,Strawberries,fruit,2,80,1
+I025,Bread Loaf,bakery,3,40,1
+I026,Burger Buns,bakery,4,8,1
+I027,Croissant,bakery,2,25,1
+I028,Pasta (dry),dry_goods,180,60,7
+I029,Rice (basmati),dry_goods,180,95,7
+I030,All Purpose Flour,dry_goods,60,35,5
+I031,Olive Oil (1L),condiment,365,280,7
+I032,Soy Sauce (500ml),condiment,365,75,7
+I033,Tomato Puree,canned,365,55,5
+I034,Coconut Milk (can),canned,365,65,5
+I035,Beer (case 24),beverage,90,900,3
+I036,Wine (bottle),beverage,30,650,3
+I037,Soft Drinks (case),beverage,180,480,5
+I038,Fresh Juice Mix,beverage,2,120,1
+I039,Coffee Beans (kg),beverage,60,750,5
+I040,Tea Bags (box),beverage,180,95,5

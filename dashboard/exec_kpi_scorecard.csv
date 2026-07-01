@@ -1,0 +1,9 @@
+kpi,baseline,optimised,improvement,improvement_pct,unit
+Food Wastage Cost (₹),27902763.0,17384333.0,10518430.0,37.7,₹
+Food Wastage % of Procurement,21.34,14.27,7.07,33.1,%
+Procurement Cost (₹),130755970.0,121815304.0,8940666.0,6.8,₹
+Food Cost as % of Revenue,59.08,53.81,5.27,8.9,%
+Stockout Days,5676.0,14447.0,-8771.0,-154.5,days
+Stockout Rate (%),3.88,9.88,-6.0,-154.5,%
+Revenue Lost to Stockouts (₹),7203786.0,19163183.0,5050317.0,70.1,₹
+Emergency Purchase Events,25529.0,41308.0,-15779.0,-61.8,events

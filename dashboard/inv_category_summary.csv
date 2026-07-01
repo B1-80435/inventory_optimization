@@ -1,0 +1,13 @@
+category,baseline_wastage_cost,opt_wastage_cost,wastage_cost_saved,reduction_pct,overstock_rate
+seafood,13110620,7805310,5305310,40.5,81.8
+meat,7349580,4796160,2553420,34.7,69.8
+dairy,2480460,1647860,832600,33.6,43.4
+beverage,2209800,1430640,779160,35.3,11.6
+vegetable,1056543,630143,426400,40.4,26.7
+bakery,865965,546545,319420,36.9,55.9
+fruit,829795,527675,302120,36.4,39.6
+canned,0,0,0,0.0,0.0
+condiment,0,0,0,0.0,0.0
+dry_goods,0,0,0,0.0,0.0
+protein,0,0,0,0.0,0.0
+spice,0,0,0,0.0,0.0

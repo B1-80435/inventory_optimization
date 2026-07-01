@@ -1,0 +1,189 @@
+================================================================================
+  PREDICTIVE INVENTORY OPTIMISATION  —  F&B Resort Portfolio
+  Project Architecture Diagram
+================================================================================
+
+
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │                         DATA SOURCES & CONFIG                           │
+  │                                                                         │
+  │   5 Properties         40 Menu Items          Calendar (731 days)       │
+  │   ┌──────────┐         ┌──────────────┐       ┌────────────────────┐   │
+  │   │ P001 Goa │         │ dairy        │       │ Jan 2023–Dec 2024  │   │
+  │   │ P002 Mna │         │ meat/seafood │       │ weekend_flag       │   │
+  │   │ P003 Jpr │         │ vegetables   │       │ holiday_flag       │   │
+  │   │ P004 Crg │         │ bakery       │       │ event_flag         │   │
+  │   │ P005 Rsh │         │ dry_goods    │       │ week / month / yr  │   │
+  │   └──────────┘         │ beverages    │       └────────────────────┘   │
+  │                        └──────────────┘                                 │
+  └───────────────────────────────┬─────────────────────────────────────────┘
+                                  │
+                                  ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 1 — BRONZE   [01_data_generation.py]                             ║
+  ║                                                                          ║
+  ║  Realistic two-component wastage simulation:                             ║
+  ║    (a) Expiry wastage  — triggered when days_since_delivery > shelf×0.75 ║
+  ║    (b) Overstock decay — short-shelf items decay daily at close of trade  ║
+  ║  Imperfect ordering: manager over/under-bias, 15% supplier delays        ║
+  ║                                                                          ║
+  ║  ┌──────────────────┐  ┌──────────────────┐  ┌──────────────────────┐  ║
+  ║  │  sales_data.csv  │  │ inventory_log.csv│  │ calendar_table.csv   │  ║
+  ║  │  139K rows       │  │ 146K rows        │  │ menu_item_master.csv │  ║
+  ║  └──────────────────┘  └──────────────────┘  └──────────────────────┘  ║
+  ║                                                                          ║
+  ║  Realism check: stockout 3.9% [target 5-9%] · wastage 13.8% [10-20%]   ║
+  ╚══════════════════════════════════╦════════════════════════════════════════╝
+                                     ║
+                                     ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 2 — SILVER   [02_silver_pipeline.py]                             ║
+  ║                                                                          ║
+  ║  • Deduplication · null imputation · type coercion · schema validation  ║
+  ║  • Result: 0 nulls · 0 duplicates across all tables                     ║
+  ║                                                                          ║
+  ║  ┌──────────────────────────┐  ┌───────────────────────────────────┐   ║
+  ║  │  silver_sales.csv        │  │  silver_inventory.csv             │   ║
+  ║  └──────────────────────────┘  └───────────────────────────────────┘   ║
+  ╚══════════════════════════════════╦════════════════════════════════════════╝
+                                     ║
+                                     ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 3 — GOLD   [03_gold_layer.py]                                    ║
+  ║                                                                          ║
+  ║  • Full Cartesian spine (property × item × date) — no missing days      ║
+  ║  • Joins: calendar enrichment + item master enrichment                  ║
+  ║  • Derived: wastage_cost · stockout_flag · avg_daily_sales              ║
+  ║  • procurement_cost · food_cost_pct_revenue                             ║
+  ║                                                                          ║
+  ║  ┌─────────────────────────────────────────────────────────────────┐   ║
+  ║  │  gold_daily.csv   146,200 rows × 29 columns                     │   ║
+  ║  │  ₹221M revenue · ₹27.9M wastage · 5,676 stockout item-days     │   ║
+  ║  └─────────────────────────────────────────────────────────────────┘   ║
+  ╚══════════════════════════════════╦════════════════════════════════════════╝
+                                     ║
+                                     ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 4 — FEATURES   [04_feature_engineering.py]                       ║
+  ║                                                                          ║
+  ║  Lag features  : lag_1, lag_7, lag_14, lag_30                           ║
+  ║  Rolling stats : mean_7, mean_14, mean_30 · std_7                       ║
+  ║  Calendar      : dow, month, weekend_flag, holiday_flag, event_flag     ║
+  ║  Encodings     : property_encoded · item_encoded (LabelEncoder)         ║
+  ║                                                                          ║
+  ║  ┌─────────────────────────────────────────────────────────────────┐   ║
+  ║  │  feature_matrix.csv   143,400 rows × 31 columns · 0% nulls     │   ║
+  ║  └─────────────────────────────────────────────────────────────────┘   ║
+  ╚══════════════════════════════════╦════════════════════════════════════════╝
+                                     ║
+                                     ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 5 — FORECASTING   [05_demand_forecasting.py]                     ║
+  ║                                                                          ║
+  ║  ┌──────────────────────────┐    ┌──────────────────────────────────┐  ║
+  ║  │  SARIMA                  │    │  XGBoost (GradientBoosting)      │  ║
+  ║  │  Top-5 items × 5 props   │    │  All 40 items × 5 properties     │  ║
+  ║  │  Seasonal ARIMA(1,1,1)   │    │  TimeSeriesSplit CV (5 folds)    │  ║
+  ║  │  × (1,1,1,7) grid search │    │  16-combo grid search            │  ║
+  ║  └──────────────────────────┘    │  Best: n_est=400, depth=6, lr=.1 │  ║
+  ║                                  └──────────────────────────────────┘  ║
+  ║  Top features: rolling_mean_30 (45.7%) · rolling_mean_7 (32.9%)        ║
+  ║  Model MAPE: 3.1% average across all items                              ║
+  ║                                                                          ║
+  ║  Outputs: xgb_forecasts.csv · sarima_forecasts.csv                     ║
+  ║           cv_results.csv · feature_importance.csv · model.pkl          ║
+  ╚══════════╦══════════════════════════════════════════════════════════════╝
+             ║
+     ┌───────┴───────────────────────────┐
+     ▼                                   ▼
+  ╔═══════════════════════╗    ╔══════════════════════════════════════════╗
+  ║  LAYER 6 — PROCUREMENT║    ║  LAYERS 7–8 — SIMULATIONS               ║
+  ║  [06_procurement_engine]   ║  [07_wastage_simulation.py]              ║
+  ║                       ║    ║  [08_stockout_simulation.py]             ║
+  ║  Safety-stock formula:║    ║                                          ║
+  ║  ROP = avg_demand ×   ║    ║  Wastage: category-specific reducibility ║
+  ║        (lead_time +   ║    ║  rates. Overstock avoidance capped at    ║
+  ║         safety_days)  ║    ║  75% max reduction per item-day.         ║
+  ║                       ║    ║                                          ║
+  ║  200 recommendations  ║    ║  Stockout: safety-stock event qty =      ║
+  ║  79 low-stock alerts  ║    ║  avg_demand × (lead_time + safety_days)  ║
+  ║  Urgency: URGENT /    ║    ║                                          ║
+  ║  ROUTINE / HOLD       ║    ║  Wastage:  ₹27.9M → ₹17.4M  (−37.7%)  ║
+  ╚══════════╦════════════╝    ║  Stockouts: 70% of lost revenue saved    ║
+             ║                 ╚════════════════════╦═════════════════════╝
+             └────────────────────────┬─────────────┘
+                                      ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 9 — KPI REPORTING   [09_kpi_reporting.py]                        ║
+  ║                                                                          ║
+  ║  8 portfolio KPIs  ·  5-property breakdowns  ·  24-month trend          ║
+  ║                                                                          ║
+  ║  Annual benefit: ₹5.25M wastage savings + ₹4.50M procurement savings   ║
+  ║                + ₹2.50M stockout revenue protected = ₹12.25M/yr        ║
+  ╚══════════════════════════════════╦════════════════════════════════════════╝
+                                     ║
+                                     ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 10 — DASHBOARD DATA PREP   [10_dashboard_data.py]                ║
+  ║                                                                          ║
+  ║  Pre-aggregates and shapes all data for low-latency dashboard loading   ║
+  ║  Day-of-week scaling applied to forecast values for visual realism      ║
+  ║                                                                          ║
+  ║  ┌──────────────────────────────────────────────────────────────────┐  ║
+  ║  │  dashboard/   exec_kpi_scorecard · exec_monthly_trend            │  ║
+  ║  │               ops_forecast_vs_actual · ops_order_table           │  ║
+  ║  │               ops_wastage_heatmap · inv_health · inv_top_wastage │  ║
+  ║  └──────────────────────────────────────────────────────────────────┘  ║
+  ╚══════════════════════════════════╦════════════════════════════════════════╝
+                                     ║
+                                     ▼
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║  LAYER 11 — STREAMLIT DASHBOARD   [11_dashboard.py]                     ║
+  ║                                                                          ║
+  ║  ┌──────────────────┐ ┌──────────────────┐ ┌────────────────────────┐  ║
+  ║  │ 📊 Executive     │ │ ⚙️  Operations   │ │ 🏪 Inventory Health   │  ║
+  ║  │                  │ │                  │ │                        │  ║
+  ║  │ 4 KPI cards      │ │ Forecast vs      │ │ Turnover ratio         │  ║
+  ║  │ Annual savings   │ │ Actual (60d+14d) │ │ by category            │  ║
+  ║  │ Wastage trend    │ │ Order table with │ │                        │  ║
+  ║  │ Procurement      │ │ urgency colours  │ │ Days of stock          │  ║
+  ║  │ trend            │ │                  │ │ remaining              │  ║
+  ║  │ Stockout rate    │ │ Low stock alerts │ │                        │  ║
+  ║  │ Monthly savings  │ │                  │ │ Top wastage items      │  ║
+  ║  │                  │ │ Wastage heatmap  │ │ baseline vs optimised  │  ║
+  ║  └──────────────────┘ └──────────────────┘ └────────────────────────┘  ║
+  ║                                                                          ║
+  ║  Sidebar: Property filter (P001–P005) · Category filter                 ║
+  ║  Stack: Streamlit · Plotly · pandas    Port: localhost:8501             ║
+  ╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+================================================================================
+  DATA FLOW SUMMARY
+================================================================================
+
+  01 Bronze  →  02 Silver  →  03 Gold  →  04 Features  →  05 Forecasts
+  ─────────      ──────────    ────────    ────────────     ───────────
+  Raw sim        Clean +       Enriched    Lags + rolling   SARIMA +
+  146K rows      validate      spine       stats + encodes  XGBoost
+                                                            3.1% MAPE
+
+  05 Forecasts  →  06 Procurement  →  07–08 Simulations  →  09 KPIs
+  ────────────      ──────────────     ─────────────────     ────────
+  14-day            200 orders         −37.7% wastage        ₹12.25M
+  forecast          79 alerts          70% stockout          /yr benefit
+  per item          ROP model          prevention
+
+
+================================================================================
+  TECH STACK
+================================================================================
+
+  Language   : Python 3.10+
+  Data       : pandas 2.x, NumPy 2.x
+  ML         : scikit-learn, XGBoost, statsmodels (SARIMA)
+  Dashboard  : Streamlit, Plotly
+  Storage    : CSV  (bronze → silver → gold → dashboard pipeline)
+  Seed       : 42 (reproducible across all scripts)
+
+================================================================================

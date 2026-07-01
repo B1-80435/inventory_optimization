@@ -1,0 +1,10 @@
+property_id,item_id,item_name,category,current_stock,days_stock_remaining,recommended_order_qty,estimated_order_cost,order_urgency,expected_delivery_date
+P001,I037,Soft Drinks (case),beverage,27,7.6,17,8160,URGENT,2025-01-06
+P002,I031,Olive Oil (1L),condiment,42,9.5,8,2240,URGENT,2025-01-08
+P003,I037,Soft Drinks (case),beverage,30,6.0,15,7200,URGENT,2025-01-06
+P004,I038,Fresh Juice Mix,beverage,21,1.5,11,1320,URGENT,2025-01-02
+P004,I031,Olive Oil (1L),condiment,37,9.2,28,7840,URGENT,2025-01-08
+P004,I037,Soft Drinks (case),beverage,23,5.8,13,6240,URGENT,2025-01-06
+P004,I033,Tomato Puree,canned,35,5.4,20,1100,URGENT,2025-01-06
+P005,I039,Coffee Beans (kg),beverage,19,7.8,10,7500,URGENT,2025-01-06
+P005,I022,Lemons,fruit,41,3.9,19,95,URGENT,2025-01-03

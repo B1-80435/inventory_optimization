@@ -1,0 +1,6 @@
+property_id,location,seasonality_type,avg_occupancy
+P001,Goa,coastal,0.72
+P002,Manali,hill,0.65
+P003,Jaipur,heritage,0.68
+P004,Coorg,plantation,0.6
+P005,Rishikesh,adventure,0.58

@@ -1,0 +1,6 @@
+property_id,total_items_to_order,total_order_cost,urgent_items,high_wastage_risk_items
+P001,20,57639,15,7
+P002,21,67235,16,8
+P003,21,70693,14,7
+P004,20,29815,14,4
+P005,23,76264,20,4

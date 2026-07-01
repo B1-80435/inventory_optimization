@@ -1,0 +1,201 @@
+property_id,item_id,item_name,category,closing_stock,avg_daily_sales,shelf_life_days,days_of_stock_remaining,status
+P003,I020,Garlic,spice,51,7.73,30,6.6,OK
+P005,I038,Fresh Juice Mix,beverage,36,11.1,2,2.0,LOW
+P002,I031,Olive Oil (1L),condiment,42,3.73,365,11.3,OVERSTOCKED
+P002,I030,All Purpose Flour,dry_goods,72,6.7,60,10.7,OVERSTOCKED
+P002,I029,Rice (basmati),dry_goods,222,17.33,180,12.8,OVERSTOCKED
+P002,I028,Pasta (dry),dry_goods,88,6.3,180,14.0,OVERSTOCKED
+P002,I027,Croissant,bakery,63,17.87,2,2.0,LOW
+P002,I026,Burger Buns,bakery,124,28.3,4,4.0,OK
+P002,I025,Bread Loaf,bakery,39,8.87,3,3.0,LOW
+P002,I024,Strawberries,fruit,29,6.67,2,2.0,LOW
+P002,I023,Mangoes,fruit,64,10.37,4,4.0,OK
+P002,I022,Lemons,fruit,96,14.63,7,6.6,OK
+P002,I021,Ginger,spice,46,6.43,14,7.2,OVERSTOCKED
+P002,I020,Garlic,spice,47,6.83,30,6.9,OK
+P002,I019,Carrots,vegetable,45,12.23,10,3.7,OK
+P002,I018,Cucumber,vegetable,47,14.77,5,3.2,OK
+P002,I017,Lettuce,vegetable,62,10.63,3,3.0,LOW
+P002,I016,Mushrooms,vegetable,49,8.1,3,3.0,LOW
+P002,I015,Spinach,vegetable,53,11.53,2,2.0,LOW
+P002,I014,Capsicum,vegetable,65,13.23,7,4.9,OK
+P002,I013,Potatoes,vegetable,93,14.7,21,6.3,OK
+P002,I012,Onions,vegetable,143,17.5,30,8.2,OVERSTOCKED
+P002,I011,Tomatoes,vegetable,117,23.23,5,5.0,OK
+P002,I032,Soy Sauce (500ml),condiment,46,3.43,365,13.4,OVERSTOCKED
+P002,I010,Eggs,protein,491,85.57,21,5.7,OK
+P002,I033,Tomato Puree,canned,70,6.33,365,11.1,OVERSTOCKED
+P002,I035,Beer (case 24),beverage,37,4.4,90,8.4,OVERSTOCKED
+P003,I016,Mushrooms,vegetable,47,8.4,3,3.0,LOW
+P003,I015,Spinach,vegetable,43,10.03,2,2.0,LOW
+P003,I014,Capsicum,vegetable,66,12.97,7,5.1,OK
+P003,I013,Potatoes,vegetable,96,16.23,21,5.9,OK
+P003,I012,Onions,vegetable,143,18.83,30,7.6,OVERSTOCKED
+P003,I011,Tomatoes,vegetable,60,22.17,5,2.7,LOW
+P003,I010,Eggs,protein,736,89.77,21,8.2,OVERSTOCKED
+P003,I009,Prawns,seafood,45,6.5,1,1.0,CRITICAL
+P003,I008,Fish Fillet,seafood,45,10.17,1,1.0,CRITICAL
+P003,I007,Mutton,meat,54,8.67,2,2.0,LOW
+P003,I006,Chicken Breast,meat,50,14.73,2,2.0,LOW
+P003,I005,Cream,dairy,36,8.27,5,4.4,OK
+P003,I004,Curd / Yogurt,dairy,66,19.23,3,3.0,LOW
+P003,I003,Butter,dairy,59,12.2,14,4.8,OK
+P003,I002,Paneer,dairy,61,12.9,4,4.0,OK
+P003,I001,Fresh Milk,dairy,102,28.9,2,2.0,LOW
+P002,I040,Tea Bags (box),beverage,22,2.77,180,7.9,OVERSTOCKED
+P002,I039,Coffee Beans (kg),beverage,22,2.2,60,10.0,OVERSTOCKED
+P002,I038,Fresh Juice Mix,beverage,90,14.3,2,2.0,LOW
+P002,I037,Soft Drinks (case),beverage,30,3.93,180,7.6,OVERSTOCKED
+P002,I036,Wine (bottle),beverage,50,5.53,30,9.0,OVERSTOCKED
+P002,I034,Coconut Milk (can),canned,30,4.6,365,6.5,OK
+P003,I017,Lettuce,vegetable,43,9.63,3,3.0,LOW
+P002,I009,Prawns,seafood,24,7.3,1,1.0,CRITICAL
+P002,I007,Mutton,meat,29,8.9,2,2.0,LOW
+P001,I021,Ginger,spice,29,6.2,14,4.7,OK
+P001,I020,Garlic,spice,82,7.83,30,10.5,OVERSTOCKED
+P001,I019,Carrots,vegetable,84,12.53,10,6.7,OK
+P001,I018,Cucumber,vegetable,67,14.33,5,4.7,OK
+P001,I017,Lettuce,vegetable,43,11.13,3,3.0,LOW
+P001,I016,Mushrooms,vegetable,52,10.07,3,3.0,LOW
+P001,I015,Spinach,vegetable,52,11.03,2,2.0,LOW
+P001,I014,Capsicum,vegetable,47,13.63,7,3.4,OK
+P001,I013,Potatoes,vegetable,132,17.4,21,7.6,OVERSTOCKED
+P001,I012,Onions,vegetable,74,19.07,30,3.9,OK
+P001,I011,Tomatoes,vegetable,87,23.27,5,3.7,OK
+P001,I010,Eggs,protein,578,94.77,21,6.1,OK
+P001,I009,Prawns,seafood,29,7.47,1,1.0,CRITICAL
+P001,I008,Fish Fillet,seafood,57,11.3,1,1.0,CRITICAL
+P001,I007,Mutton,meat,49,8.67,2,2.0,LOW
+P001,I006,Chicken Breast,meat,56,15.07,2,2.0,LOW
+P001,I005,Cream,dairy,36,7.67,5,4.7,OK
+P001,I004,Curd / Yogurt,dairy,56,19.53,3,2.9,LOW
+P001,I003,Butter,dairy,101,11.2,14,9.0,OVERSTOCKED
+P001,I002,Paneer,dairy,49,15.23,4,3.2,OK
+P001,I001,Fresh Milk,dairy,164,34.93,2,2.0,LOW
+P001,I022,Lemons,fruit,79,15.3,7,5.2,OK
+P002,I008,Fish Fillet,seafood,63,9.7,1,1.0,CRITICAL
+P001,I023,Mangoes,fruit,66,10.8,4,4.0,OK
+P001,I025,Bread Loaf,bakery,29,9.47,3,3.0,LOW
+P002,I006,Chicken Breast,meat,83,12.6,2,2.0,LOW
+P002,I005,Cream,dairy,54,7.47,5,5.0,OK
+P002,I004,Curd / Yogurt,dairy,106,18.53,3,3.0,LOW
+P002,I003,Butter,dairy,63,10.97,14,5.7,OK
+P002,I002,Paneer,dairy,117,13.33,4,4.0,OK
+P002,I001,Fresh Milk,dairy,172,29.63,2,2.0,LOW
+P001,I040,Tea Bags (box),beverage,24,3.13,180,7.7,OVERSTOCKED
+P001,I039,Coffee Beans (kg),beverage,21,2.27,60,9.3,OVERSTOCKED
+P001,I038,Fresh Juice Mix,beverage,67,16.63,2,2.0,LOW
+P001,I037,Soft Drinks (case),beverage,27,3.57,180,7.6,OVERSTOCKED
+P001,I036,Wine (bottle),beverage,37,6.73,30,5.5,OK
+P001,I035,Beer (case 24),beverage,42,5.47,90,7.7,OVERSTOCKED
+P001,I034,Coconut Milk (can),canned,45,4.3,365,10.5,OVERSTOCKED
+P001,I033,Tomato Puree,canned,77,6.47,365,11.9,OVERSTOCKED
+P001,I032,Soy Sauce (500ml),condiment,29,2.87,365,10.1,OVERSTOCKED
+P001,I031,Olive Oil (1L),condiment,58,4.23,365,13.7,OVERSTOCKED
+P001,I030,All Purpose Flour,dry_goods,76,7.63,60,10.0,OVERSTOCKED
+P001,I029,Rice (basmati),dry_goods,188,19.73,180,9.5,OVERSTOCKED
+P001,I028,Pasta (dry),dry_goods,92,5.97,180,15.4,OVERSTOCKED
+P001,I027,Croissant,bakery,120,19.37,2,2.0,LOW
+P001,I026,Burger Buns,bakery,90,31.53,4,2.9,LOW
+P001,I024,Strawberries,fruit,48,8.23,2,2.0,LOW
+P005,I039,Coffee Beans (kg),beverage,19,1.97,60,9.6,OVERSTOCKED
+P003,I018,Cucumber,vegetable,52,12.43,5,4.2,OK
+P003,I021,Ginger,spice,42,5.23,14,8.0,OVERSTOCKED
+P005,I012,Onions,vegetable,106,14.67,30,7.2,OVERSTOCKED
+P005,I011,Tomatoes,vegetable,90,17.17,5,5.0,OK
+P005,I010,Eggs,protein,375,68.97,21,5.4,OK
+P005,I009,Prawns,seafood,33,6.27,1,1.0,CRITICAL
+P005,I008,Fish Fillet,seafood,58,8.37,1,1.0,CRITICAL
+P005,I007,Mutton,meat,36,6.2,2,2.0,LOW
+P005,I006,Chicken Breast,meat,64,10.17,2,2.0,LOW
+P005,I005,Cream,dairy,53,5.67,5,5.0,OK
+P005,I004,Curd / Yogurt,dairy,56,15.2,3,3.0,LOW
+P005,I003,Butter,dairy,69,8.9,14,7.8,OVERSTOCKED
+P005,I002,Paneer,dairy,54,11.0,4,4.0,OK
+P005,I001,Fresh Milk,dairy,156,23.67,2,2.0,LOW
+P004,I040,Tea Bags (box),beverage,28,2.67,180,10.5,OVERSTOCKED
+P004,I039,Coffee Beans (kg),beverage,22,2.1,60,10.5,OVERSTOCKED
+P004,I038,Fresh Juice Mix,beverage,21,11.43,2,1.8,LOW
+P004,I037,Soft Drinks (case),beverage,23,3.3,180,7.0,OK
+P004,I036,Wine (bottle),beverage,33,5.57,30,5.9,OK
+P004,I035,Beer (case 24),beverage,39,4.3,90,9.1,OVERSTOCKED
+P004,I034,Coconut Milk (can),canned,36,3.97,365,9.1,OVERSTOCKED
+P004,I033,Tomato Puree,canned,35,5.5,365,6.4,OK
+P004,I032,Soy Sauce (500ml),condiment,29,3.1,365,9.4,OVERSTOCKED
+P005,I013,Potatoes,vegetable,117,12.63,21,9.3,OVERSTOCKED
+P004,I031,Olive Oil (1L),condiment,37,3.67,365,10.1,OVERSTOCKED
+P005,I014,Capsicum,vegetable,67,11.0,7,6.1,OK
+P005,I016,Mushrooms,vegetable,24,6.97,3,3.0,LOW
+P005,I037,Soft Drinks (case),beverage,27,2.1,180,12.9,OVERSTOCKED
+P005,I036,Wine (bottle),beverage,44,4.3,30,10.2,OVERSTOCKED
+P005,I035,Beer (case 24),beverage,24,4.37,90,5.5,OK
+P005,I034,Coconut Milk (can),canned,44,3.1,365,14.2,OVERSTOCKED
+P005,I033,Tomato Puree,canned,66,4.53,365,14.6,OVERSTOCKED
+P005,I032,Soy Sauce (500ml),condiment,31,2.33,365,13.3,OVERSTOCKED
+P005,I031,Olive Oil (1L),condiment,48,2.3,365,20.9,OVERSTOCKED
+P005,I030,All Purpose Flour,dry_goods,68,6.37,60,10.7,OVERSTOCKED
+P005,I029,Rice (basmati),dry_goods,278,14.2,180,19.6,OVERSTOCKED
+P005,I028,Pasta (dry),dry_goods,71,4.27,180,16.6,OVERSTOCKED
+P005,I027,Croissant,bakery,103,14.73,2,2.0,LOW
+P005,I026,Burger Buns,bakery,154,22.93,4,4.0,OK
+P005,I025,Bread Loaf,bakery,30,6.77,3,3.0,LOW
+P005,I024,Strawberries,fruit,32,6.63,2,2.0,LOW
+P005,I023,Mangoes,fruit,34,8.73,4,3.9,OK
+P005,I022,Lemons,fruit,41,10.87,7,3.8,OK
+P005,I021,Ginger,spice,41,4.0,14,10.2,OVERSTOCKED
+P005,I020,Garlic,spice,43,5.27,30,8.2,OVERSTOCKED
+P005,I019,Carrots,vegetable,62,9.87,10,6.3,OK
+P005,I018,Cucumber,vegetable,73,10.2,5,5.0,OK
+P005,I017,Lettuce,vegetable,30,8.23,3,3.0,LOW
+P005,I015,Spinach,vegetable,51,8.73,2,2.0,LOW
+P003,I019,Carrots,vegetable,77,11.2,10,6.9,OK
+P004,I030,All Purpose Flour,dry_goods,50,7.13,60,7.0,OK
+P004,I028,Pasta (dry),dry_goods,78,4.9,180,15.9,OVERSTOCKED
+P004,I002,Paneer,dairy,53,13.0,4,4.0,OK
+P004,I001,Fresh Milk,dairy,86,26.2,2,2.0,LOW
+P003,I040,Tea Bags (box),beverage,42,2.93,180,14.3,OVERSTOCKED
+P003,I039,Coffee Beans (kg),beverage,22,1.97,60,11.2,OVERSTOCKED
+P003,I038,Fresh Juice Mix,beverage,93,15.87,2,2.0,LOW
+P003,I037,Soft Drinks (case),beverage,30,3.83,180,7.8,OVERSTOCKED
+P003,I036,Wine (bottle),beverage,50,6.1,30,8.2,OVERSTOCKED
+P003,I035,Beer (case 24),beverage,33,4.63,90,7.1,OVERSTOCKED
+P003,I034,Coconut Milk (can),canned,29,2.97,365,9.8,OVERSTOCKED
+P003,I033,Tomato Puree,canned,53,6.83,365,7.8,OVERSTOCKED
+P003,I032,Soy Sauce (500ml),condiment,45,2.8,365,16.1,OVERSTOCKED
+P003,I031,Olive Oil (1L),condiment,49,4.2,365,11.7,OVERSTOCKED
+P003,I030,All Purpose Flour,dry_goods,59,7.43,60,7.9,OVERSTOCKED
+P003,I029,Rice (basmati),dry_goods,310,18.9,180,16.4,OVERSTOCKED
+P003,I028,Pasta (dry),dry_goods,101,5.93,180,17.0,OVERSTOCKED
+P003,I027,Croissant,bakery,72,18.63,2,2.0,LOW
+P003,I026,Burger Buns,bakery,176,30.0,4,4.0,OK
+P003,I025,Bread Loaf,bakery,32,8.4,3,3.0,LOW
+P003,I024,Strawberries,fruit,40,7.0,2,2.0,LOW
+P003,I023,Mangoes,fruit,42,11.2,4,3.8,OK
+P003,I022,Lemons,fruit,62,14.7,7,4.2,OK
+P004,I003,Butter,dairy,71,8.77,14,8.1,OVERSTOCKED
+P004,I029,Rice (basmati),dry_goods,148,15.57,180,9.5,OVERSTOCKED
+P004,I004,Curd / Yogurt,dairy,51,15.3,3,3.0,LOW
+P004,I006,Chicken Breast,meat,53,10.77,2,2.0,LOW
+P004,I027,Croissant,bakery,98,16.1,2,2.0,LOW
+P004,I026,Burger Buns,bakery,138,25.57,4,4.0,OK
+P004,I025,Bread Loaf,bakery,47,7.93,3,3.0,LOW
+P004,I024,Strawberries,fruit,39,6.07,2,2.0,LOW
+P004,I023,Mangoes,fruit,63,9.3,4,4.0,OK
+P004,I022,Lemons,fruit,47,12.4,7,3.8,OK
+P004,I021,Ginger,spice,39,4.47,14,8.7,OVERSTOCKED
+P004,I020,Garlic,spice,67,5.83,30,11.5,OVERSTOCKED
+P004,I019,Carrots,vegetable,44,11.43,10,3.8,OK
+P004,I018,Cucumber,vegetable,50,11.43,5,4.4,OK
+P004,I017,Lettuce,vegetable,55,8.4,3,3.0,LOW
+P004,I016,Mushrooms,vegetable,46,6.4,3,3.0,LOW
+P004,I015,Spinach,vegetable,44,9.5,2,2.0,LOW
+P004,I014,Capsicum,vegetable,77,12.13,7,6.3,OK
+P004,I013,Potatoes,vegetable,67,13.13,21,5.1,OK
+P004,I012,Onions,vegetable,57,14.93,30,3.8,OK
+P004,I011,Tomatoes,vegetable,128,20.77,5,5.0,OK
+P004,I010,Eggs,protein,666,76.73,21,8.7,OVERSTOCKED
+P004,I009,Prawns,seafood,29,5.57,1,1.0,CRITICAL
+P004,I008,Fish Fillet,seafood,47,9.2,1,1.0,CRITICAL
+P004,I007,Mutton,meat,51,8.07,2,2.0,LOW
+P004,I005,Cream,dairy,47,6.13,5,5.0,OK
+P005,I040,Tea Bags (box),beverage,21,2.07,180,10.1,OVERSTOCKED

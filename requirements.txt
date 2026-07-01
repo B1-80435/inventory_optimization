@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Predictive Inventory Optimisation — F&B Resort Portfolio
+# Python 3.10+ required  |  Tested on Python 3.13
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core Data Processing ──────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.1.0
+
+# ── Machine Learning & Forecasting ───────────────────────────────────────────
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+statsmodels>=0.14.0          # SARIMA / SARIMAX models
+
+# ── Dashboard & Visualisation ─────────────────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.20.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+joblib>=1.3.0                 # Model serialisation (used by scikit-learn)
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Installation
+#   pip install -r requirements.txt
+#
+# If using Python 3.13 with a system-managed environment:
+#   pip install -r requirements.txt --break-system-packages
+# ─────────────────────────────────────────────────────────────────────────────

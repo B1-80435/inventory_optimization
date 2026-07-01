@@ -1,0 +1,201 @@
+property_id,item_id,item_name,category,inventory_turnover_rate,date,avg_turnover_30d
+P003,I020,Garlic,spice,0.2154,2024-12-31,0.1404
+P005,I038,Fresh Juice Mix,beverage,0.371,2024-12-31,0.2
+P002,I031,Olive Oil (1L),condiment,0.125,2024-12-31,0.0834
+P002,I030,All Purpose Flour,dry_goods,0.1529,2024-12-31,0.1024
+P002,I029,Rice (basmati),dry_goods,0.0976,2024-12-31,0.0799
+P002,I028,Pasta (dry),dry_goods,0.0538,2024-12-31,0.0927
+P002,I027,Croissant,bakery,0.2083,2024-12-31,0.237
+P002,I026,Burger Buns,bakery,0.2108,2024-12-31,0.2207
+P002,I025,Bread Loaf,bakery,0.16,2024-12-31,0.2404
+P002,I024,Strawberries,fruit,0.1739,2024-12-31,0.2148
+P002,I023,Mangoes,fruit,0.2667,2024-12-31,0.2184
+P002,I022,Lemons,fruit,0.1488,2024-12-31,0.1936
+P002,I021,Ginger,spice,0.3333,2024-12-31,0.2015
+P002,I020,Garlic,spice,0.1607,2024-12-31,0.1381
+P002,I019,Carrots,vegetable,0.3478,2024-12-31,0.2596
+P002,I018,Cucumber,vegetable,0.3291,2024-12-31,0.2749
+P002,I017,Lettuce,vegetable,0.3571,2024-12-31,0.2729
+P002,I016,Mushrooms,vegetable,0.5,2024-12-31,0.2312
+P002,I015,Spinach,vegetable,0.5641,2024-12-31,0.2576
+P002,I014,Capsicum,vegetable,0.5263,2024-12-31,0.2447
+P002,I013,Potatoes,vegetable,0.2185,2024-12-31,0.1619
+P002,I012,Onions,vegetable,0.2857,2024-12-31,0.165
+P002,I011,Tomatoes,vegetable,0.4217,2024-12-31,0.2683
+P002,I032,Soy Sauce (500ml),condiment,0.0417,2024-12-31,0.1008
+P002,I010,Eggs,protein,0.1911,2024-12-31,0.1668
+P002,I033,Tomato Puree,canned,0.1026,2024-12-31,0.1152
+P002,I035,Beer (case 24),beverage,0.381,2024-12-31,0.1541
+P003,I016,Mushrooms,vegetable,0.4643,2024-12-31,0.2507
+P003,I015,Spinach,vegetable,0.2344,2024-12-31,0.2118
+P003,I014,Capsicum,vegetable,0.2022,2024-12-31,0.2254
+P003,I013,Potatoes,vegetable,0.1504,2024-12-31,0.1763
+P003,I012,Onions,vegetable,0.2754,2024-12-31,0.1836
+P003,I011,Tomatoes,vegetable,0.25,2024-12-31,0.2403
+P003,I010,Eggs,protein,0.2854,2024-12-31,0.1728
+P003,I009,Prawns,seafood,0.3182,2024-12-31,0.2088
+P003,I008,Fish Fillet,seafood,0.8421,2024-12-31,0.2419
+P003,I007,Mutton,meat,0.325,2024-12-31,0.2221
+P003,I006,Chicken Breast,meat,0.2121,2024-12-31,0.2461
+P003,I005,Cream,dairy,0.1852,2024-12-31,0.1953
+P003,I004,Curd / Yogurt,dairy,0.2083,2024-12-31,0.2553
+P003,I003,Butter,dairy,0.2237,2024-12-31,0.1863
+P003,I002,Paneer,dairy,0.2472,2024-12-31,0.1501
+P003,I001,Fresh Milk,dairy,0.2442,2024-12-31,0.2191
+P002,I040,Tea Bags (box),beverage,0.12,2024-12-31,0.097
+P002,I039,Coffee Beans (kg),beverage,0.0435,2024-12-31,0.1112
+P002,I038,Fresh Juice Mix,beverage,0.4242,2024-12-31,0.2481
+P002,I037,Soft Drinks (case),beverage,0.0909,2024-12-31,0.1164
+P002,I036,Wine (bottle),beverage,0.1228,2024-12-31,0.1364
+P002,I034,Coconut Milk (can),canned,0.1667,2024-12-31,0.11
+P003,I017,Lettuce,vegetable,0.2154,2024-12-31,0.2288
+P002,I009,Prawns,seafood,0.1613,2024-12-31,0.2412
+P002,I007,Mutton,meat,0.25,2024-12-31,0.2259
+P001,I021,Ginger,spice,0.2162,2024-12-31,0.1711
+P001,I020,Garlic,spice,0.3333,2024-12-31,0.1401
+P001,I019,Carrots,vegetable,0.4138,2024-12-31,0.2203
+P001,I018,Cucumber,vegetable,0.163,2024-12-31,0.2504
+P001,I017,Lettuce,vegetable,0.2812,2024-12-31,0.226
+P001,I016,Mushrooms,vegetable,0.3704,2024-12-31,0.2561
+P001,I015,Spinach,vegetable,0.1571,2024-12-31,0.2197
+P001,I014,Capsicum,vegetable,0.2419,2024-12-31,0.2318
+P001,I013,Potatoes,vegetable,0.12,2024-12-31,0.1693
+P001,I012,Onions,vegetable,0.2128,2024-12-31,0.1659
+P001,I011,Tomatoes,vegetable,0.2086,2024-12-31,0.2299
+P001,I010,Eggs,protein,0.1778,2024-12-31,0.1796
+P001,I009,Prawns,seafood,0.2391,2024-12-31,0.2258
+P001,I008,Fish Fillet,seafood,0.4872,2024-12-31,0.2313
+P001,I007,Mutton,meat,0.1475,2024-12-31,0.2199
+P001,I006,Chicken Breast,meat,0.8462,2024-12-31,0.2722
+P001,I005,Cream,dairy,0.283,2024-12-31,0.182
+P001,I004,Curd / Yogurt,dairy,0.2532,2024-12-31,0.246
+P001,I003,Butter,dairy,0.2712,2024-12-31,0.1636
+P001,I002,Paneer,dairy,0.2651,2024-12-31,0.2065
+P001,I001,Fresh Milk,dairy,0.4607,2024-12-31,0.2737
+P001,I022,Lemons,fruit,0.1739,2024-12-31,0.1792
+P002,I008,Fish Fillet,seafood,0.1714,2024-12-31,0.2344
+P001,I023,Mangoes,fruit,0.4545,2024-12-31,0.214
+P001,I025,Bread Loaf,bakery,0.2105,2024-12-31,0.2516
+P002,I006,Chicken Breast,meat,0.3065,2024-12-31,0.229
+P002,I005,Cream,dairy,0.3333,2024-12-31,0.1764
+P002,I004,Curd / Yogurt,dairy,0.4286,2024-12-31,0.2567
+P002,I003,Butter,dairy,0.1818,2024-12-31,0.173
+P002,I002,Paneer,dairy,0.2113,2024-12-31,0.1574
+P002,I001,Fresh Milk,dairy,0.339,2024-12-31,0.2277
+P001,I040,Tea Bags (box),beverage,0.1724,2024-12-31,0.1006
+P001,I039,Coffee Beans (kg),beverage,0.0455,2024-12-31,0.0985
+P001,I038,Fresh Juice Mix,beverage,0.2828,2024-12-31,0.2419
+P001,I037,Soft Drinks (case),beverage,0.2059,2024-12-31,0.0913
+P001,I036,Wine (bottle),beverage,0.2128,2024-12-31,0.1548
+P001,I035,Beer (case 24),beverage,0.4074,2024-12-31,0.1663
+P001,I034,Coconut Milk (can),canned,0.0625,2024-12-31,0.0968
+P001,I033,Tomato Puree,canned,0.0941,2024-12-31,0.1049
+P001,I032,Soy Sauce (500ml),condiment,0.0938,2024-12-31,0.0799
+P001,I031,Olive Oil (1L),condiment,0.0794,2024-12-31,0.0853
+P001,I030,All Purpose Flour,dry_goods,0.0843,2024-12-31,0.102
+P001,I029,Rice (basmati),dry_goods,0.1336,2024-12-31,0.0812
+P001,I028,Pasta (dry),dry_goods,0.0891,2024-12-31,0.0769
+P001,I027,Croissant,bakery,0.3077,2024-12-31,0.2236
+P001,I026,Burger Buns,bakery,0.3026,2024-12-31,0.2208
+P001,I024,Strawberries,fruit,0.3947,2024-12-31,0.2538
+P005,I039,Coffee Beans (kg),beverage,0.2083,2024-12-31,0.108
+P003,I018,Cucumber,vegetable,0.1646,2024-12-31,0.2288
+P003,I021,Ginger,spice,0.3636,2024-12-31,0.1756
+P005,I012,Onions,vegetable,0.1167,2024-12-31,0.1686
+P005,I011,Tomatoes,vegetable,0.6087,2024-12-31,0.2037
+P005,I010,Eggs,protein,0.2347,2024-12-31,0.1571
+P005,I009,Prawns,seafood,0.5217,2024-12-31,0.2415
+P005,I008,Fish Fillet,seafood,0.3333,2024-12-31,0.2178
+P005,I007,Mutton,meat,0.1522,2024-12-31,0.1987
+P005,I006,Chicken Breast,meat,0.3171,2024-12-31,0.2171
+P005,I005,Cream,dairy,0.2,2024-12-31,0.1664
+P005,I004,Curd / Yogurt,dairy,0.2308,2024-12-31,0.2127
+P005,I003,Butter,dairy,0.08,2024-12-31,0.1581
+P005,I002,Paneer,dairy,0.1364,2024-12-31,0.1524
+P005,I001,Fresh Milk,dairy,0.2679,2024-12-31,0.2208
+P004,I040,Tea Bags (box),beverage,0.0,2024-12-31,0.1077
+P004,I039,Coffee Beans (kg),beverage,0.0833,2024-12-31,0.1191
+P004,I038,Fresh Juice Mix,beverage,0.5,2024-12-31,0.2248
+P004,I037,Soft Drinks (case),beverage,0.2069,2024-12-31,0.1022
+P004,I036,Wine (bottle),beverage,0.2143,2024-12-31,0.1502
+P004,I035,Beer (case 24),beverage,0.1905,2024-12-31,0.1489
+P004,I034,Coconut Milk (can),canned,0.1,2024-12-31,0.1088
+P004,I033,Tomato Puree,canned,0.2222,2024-12-31,0.1076
+P004,I032,Soy Sauce (500ml),condiment,0.1212,2024-12-31,0.0975
+P005,I013,Potatoes,vegetable,0.1935,2024-12-31,0.1592
+P004,I031,Olive Oil (1L),condiment,0.1778,2024-12-31,0.0864
+P005,I014,Capsicum,vegetable,0.3889,2024-12-31,0.2189
+P005,I016,Mushrooms,vegetable,0.2162,2024-12-31,0.2053
+P005,I037,Soft Drinks (case),beverage,0.069,2024-12-31,0.064
+P005,I036,Wine (bottle),beverage,0.4,2024-12-31,0.1236
+P005,I035,Beer (case 24),beverage,0.2258,2024-12-31,0.1679
+P005,I034,Coconut Milk (can),canned,0.0435,2024-12-31,0.0811
+P005,I033,Tomato Puree,canned,0.1944,2024-12-31,0.0961
+P005,I032,Soy Sauce (500ml),condiment,0.0606,2024-12-31,0.075
+P005,I031,Olive Oil (1L),condiment,0.0588,2024-12-31,0.0585
+P005,I030,All Purpose Flour,dry_goods,0.0811,2024-12-31,0.1056
+P005,I029,Rice (basmati),dry_goods,0.1824,2024-12-31,0.0741
+P005,I028,Pasta (dry),dry_goods,0.0779,2024-12-31,0.0692
+P005,I027,Croissant,bakery,0.2459,2024-12-31,0.2128
+P005,I026,Burger Buns,bakery,0.3059,2024-12-31,0.2064
+P005,I025,Bread Loaf,bakery,0.1875,2024-12-31,0.223
+P005,I024,Strawberries,fruit,0.65,2024-12-31,0.2558
+P005,I023,Mangoes,fruit,0.2292,2024-12-31,0.2044
+P005,I022,Lemons,fruit,0.3108,2024-12-31,0.1614
+P005,I021,Ginger,spice,0.2273,2024-12-31,0.1414
+P005,I020,Garlic,spice,0.1569,2024-12-31,0.1151
+P005,I019,Carrots,vegetable,0.359,2024-12-31,0.2408
+P005,I018,Cucumber,vegetable,0.3333,2024-12-31,0.2118
+P005,I017,Lettuce,vegetable,0.2273,2024-12-31,0.2487
+P005,I015,Spinach,vegetable,0.2857,2024-12-31,0.2
+P003,I019,Carrots,vegetable,0.3409,2024-12-31,0.2171
+P004,I030,All Purpose Flour,dry_goods,0.1379,2024-12-31,0.1168
+P004,I028,Pasta (dry),dry_goods,0.0824,2024-12-31,0.0737
+P004,I002,Paneer,dairy,0.2921,2024-12-31,0.1755
+P004,I001,Fresh Milk,dairy,0.3,2024-12-31,0.2224
+P003,I040,Tea Bags (box),beverage,0.2083,2024-12-31,0.1009
+P003,I039,Coffee Beans (kg),beverage,0.12,2024-12-31,0.0933
+P003,I038,Fresh Juice Mix,beverage,0.2941,2024-12-31,0.2716
+P003,I037,Soft Drinks (case),beverage,0.1892,2024-12-31,0.1071
+P003,I036,Wine (bottle),beverage,0.1525,2024-12-31,0.1503
+P003,I035,Beer (case 24),beverage,0.1951,2024-12-31,0.149
+P003,I034,Coconut Milk (can),canned,0.1471,2024-12-31,0.0677
+P003,I033,Tomato Puree,canned,0.1167,2024-12-31,0.1133
+P003,I032,Soy Sauce (500ml),condiment,0.1176,2024-12-31,0.0757
+P003,I031,Olive Oil (1L),condiment,0.1091,2024-12-31,0.0949
+P003,I030,All Purpose Flour,dry_goods,0.0635,2024-12-31,0.1009
+P003,I029,Rice (basmati),dry_goods,0.1472,2024-12-31,0.0878
+P003,I028,Pasta (dry),dry_goods,0.1346,2024-12-31,0.0878
+P003,I027,Croissant,bakery,0.2397,2024-12-31,0.2345
+P003,I026,Burger Buns,bakery,0.3645,2024-12-31,0.2445
+P003,I025,Bread Loaf,bakery,0.1364,2024-12-31,0.2084
+P003,I024,Strawberries,fruit,0.5,2024-12-31,0.221
+P003,I023,Mangoes,fruit,0.2344,2024-12-31,0.2355
+P003,I022,Lemons,fruit,0.2174,2024-12-31,0.1709
+P004,I003,Butter,dairy,0.1341,2024-12-31,0.1482
+P004,I029,Rice (basmati),dry_goods,0.1395,2024-12-31,0.0795
+P004,I004,Curd / Yogurt,dairy,0.1625,2024-12-31,0.2305
+P004,I006,Chicken Breast,meat,0.1688,2024-12-31,0.2143
+P004,I027,Croissant,bakery,0.3235,2024-12-31,0.2296
+P004,I026,Burger Buns,bakery,0.4651,2024-12-31,0.2304
+P004,I025,Bread Loaf,bakery,0.2727,2024-12-31,0.221
+P004,I024,Strawberries,fruit,0.35,2024-12-31,0.2363
+P004,I023,Mangoes,fruit,0.3571,2024-12-31,0.2212
+P004,I022,Lemons,fruit,0.2419,2024-12-31,0.1679
+P004,I021,Ginger,spice,0.0714,2024-12-31,0.1589
+P004,I020,Garlic,spice,0.1176,2024-12-31,0.1279
+P004,I019,Carrots,vegetable,0.2281,2024-12-31,0.2416
+P004,I018,Cucumber,vegetable,0.1408,2024-12-31,0.2268
+P004,I017,Lettuce,vegetable,0.3226,2024-12-31,0.2247
+P004,I016,Mushrooms,vegetable,0.3704,2024-12-31,0.1967
+P004,I015,Spinach,vegetable,0.2615,2024-12-31,0.2647
+P004,I014,Capsicum,vegetable,0.4364,2024-12-31,0.235
+P004,I013,Potatoes,vegetable,0.1625,2024-12-31,0.1621
+P004,I012,Onions,vegetable,0.2297,2024-12-31,0.1629
+P004,I011,Tomatoes,vegetable,0.3333,2024-12-31,0.2406
+P004,I010,Eggs,protein,0.2665,2024-12-31,0.1756
+P004,I009,Prawns,seafood,0.1667,2024-12-31,0.1904
+P004,I008,Fish Fillet,seafood,0.3846,2024-12-31,0.2358
+P004,I007,Mutton,meat,0.3947,2024-12-31,0.2216
+P004,I005,Cream,dairy,0.3333,2024-12-31,0.1778
+P005,I040,Tea Bags (box),beverage,0.125,2024-12-31,0.082
